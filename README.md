@@ -1,7 +1,7 @@
 # ⭐ Darsh Kashyap
 
 ### 👨‍💻 First-year B.Tech CSE Student @ Galgotias University  
-### 🛍️ Currently building a Full-Stack Clothes Selling App  
+### 🛍️ Currently building a Projects
 ### 🧠 17 y/o Developer | Learning TypeScript
 
 ---
