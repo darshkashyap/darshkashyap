@@ -2,7 +2,7 @@
 
 ### 👨‍💻 First-year B.Tech CSE Student @ Galgotias University  
 ### 🛍️ Currently building Projects
-### 🧠 17 y/o Developer | Learning TypeScript
+### 🧠 18 y/o Developer | Learning TypeScript
 
 ---
 
