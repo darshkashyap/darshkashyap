@@ -1,6 +1,6 @@
 # ⭐ Darsh Kashyap
 
-### 👨‍💻 First-year B.Tech CSE Student @ Galgotias University  
+### 👨‍💻 Second-year B.Tech CSE Student @ Galgotias University  
 ### 🛍️ Currently building Projects
 ### 🧠 18 y/o Developer | Learning TypeScript
 
