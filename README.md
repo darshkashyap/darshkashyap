@@ -1,64 +1,76 @@
 # ⭐ Darsh Kashyap
 
-### 👨‍💻 Second-year B.Tech CSE Student @ Galgotias University  
-### 🛍️ Currently building Projects
-### 🧠 18 y/o Developer | Learning TypeScript
+### 👨‍💻 Second-year B.Tech CSE Student @ Galgotias University
+### 🛍️ Building Projects | Exploring Full Stack Development
+### 🧠 Developer | Learning TypeScript
 
 ---
 
-## 🚀 Tech Stack & Skills  
-
+## 🚀 Tech Stack & Skills
 
 ### **Frontend**
-<p align="left">
-  <!-- Tailwind (white) -->
-  <img src="https://raw.githubusercontent.com/tailwindlabs/tailwindcss/HEAD/.github/logo-light.svg" width="50" />
 
-  <!-- HTML (white) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" width="50" style="filter: invert(1);" />
-
-  <!-- CSS (white) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" width="50" style="filter: invert(1);" />
-
-  <!-- JS (white) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" style="filter: invert(1);" />
-
-  <!-- React (white) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" style="filter: invert(1);" />
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" height="45" />
 </p>
 
-### **Backend**
-<p align="left">
+### **Backend & Database**
 
-  <!-- Express (white icon) -->
-  <img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/express.svg" width="60"/>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" height="45" />
+</p>
 
-  <!-- MongoDB (white) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50" style="filter: invert(1);" />
+### **Tools & Platforms**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="45" />
 </p>
 
 ---
 
 ## 📚 Currently Learning
 
-- TypeScript  
-- Advanced React UI patterns  
-- Backend architecture (Node.js, Express, MongoDB)
+- TypeScript
+- Advanced React UI Patterns
+- Backend Architecture
+- Building Scalable Full Stack Applications
+
+---
+
+## 💻 Featured Projects
+
+Coming soon! Check out my repositories to see what I'm building.
+
+[**Explore My GitHub Repositories →**](https://github.com/darshkashyap?tab=repositories)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=darshkashyap&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshkashyap&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
 ---
 
 ## 🔗 Connect With Me
 
-<p align="left">
-  <a href="https://x.com/imustbedarsh" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" width="45" style="filter: invert(1);" />
-  </a>
-  
-  <a href="https://www.linkedin.com/in/darsh-kashyap-020163369/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" style="filter: invert(1);" />
-  </a>
+<p>
+<a href="https://x.com/imustbedarsh">
+<img src="https://skillicons.dev/icons?i=twitter" height="35" />
+</a>
+<a href="https://www.linkedin.com/in/darsh-kashyap-020163369/">
+<img src="https://skillicons.dev/icons?i=linkedin" height="35" />
+</a>
+<a href="mailto:dkdarshkashyap07@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="35" />
+</a>
 </p>
 
 ---
 
+<p align="center">
+<i>Learning. Building. Improving. 🚀</i>
+</p>
 
